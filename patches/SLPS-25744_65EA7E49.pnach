@@ -1,0 +1,7 @@
+gametitle=Saint Seiya - Meiou Hades Juunikyuu Hen [NTSC-J] (SLPS-25744) Korean Patch v1.0
+
+[Widescreen 16:9]
+gsaspectratio=16:9
+description=Widescreen Hack (Korean patch CRC 65EA7E49, from PCSX2 official SLPS-25744_9051D2DF)
+
+patch=1,EE,00162c68,word,3c033f40
